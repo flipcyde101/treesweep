@@ -1,0 +1,25 @@
+{
+  "name": "treesweep",
+  "version": "0.1.0",
+  "description": "Scan and safely clean stale project caches, worktrees, and merged repositories.",
+  "type": "module",
+  "main": "./src/index.js",
+  "bin": {
+    "treesweep": "./bin/treesweep.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "cli",
+    "cleanup",
+    "git",
+    "worktree",
+    "cache",
+    "disk-space"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
